@@ -44,7 +44,30 @@ kuteb_language = {
     "breathe": "ija",
     "burn": "twitæn",
     "child": "mbái"
-}
+},
+hausa_language = {
+    "all": "duka",
+    "and": "da",
+    "animal": "dabba",
+    "ashes": "toka",
+    "at": "a",
+    "back": "baya",
+    "bad": "mummuna",
+    "bark": "haushi",
+    "because": "saboda",
+    "belly": "ciki",
+    "big": "babba",
+    "bird": "tsuntsu",
+    "bite": "cizo",
+    "black": "baki",
+    "blood": "jini",
+    "blow": "busa",
+    "bone": "kashi",
+    "breathe": "numfashi",
+    "burn": "kona",
+    "child": "yaro"
+},
+
 }
 
 
